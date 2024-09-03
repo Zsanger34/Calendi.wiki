@@ -1,4 +1,0 @@
-[AI_Calendar_App_Development_Phase_1_Project_Setup.docx](https://github.com/user-attachments/files/16855175/AI_Calendar_App_Development_Phase_1_Project_Setup.docx)
-[AI_Calendar_App_Development_Phase_2_Core_Feature_Development.docx](https://github.com/user-attachments/files/16855176/AI_Calendar_App_Development_Phase_2_Core_Feature_Development.docx)
-[AI_Calendar_App_Development_Phase_3_UI_UX_Design.docx](https://github.com/user-attachments/files/16855177/AI_Calendar_App_Development_Phase_3_UI_UX_Design.docx)
-[AI_Calendar_App_Development_Phase_4_Final_Testing_and_Deployment.docx](https://github.com/user-attachments/files/16855178/AI_Calendar_App_Development_Phase_4_Final_Testing_and_Deployment.docx)
